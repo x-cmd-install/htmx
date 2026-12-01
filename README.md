@@ -24,16 +24,6 @@ Total: **107,175** lines of code across **350** files in the top 5 languages.
 | Svg | 1,013 | 4 | 23 | 44 |
 | Css | 873 | 19 | 152 | 2 |
 
-## OpenSSF Scorecard
-
-Overall score: **5.1 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (4/10) — Found 14/30 approved changesets -- score normalized to 4
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-
 ## Source
 
 - **Upstream**: <https://github.com/bigskysoftware/htmx>
@@ -48,22 +38,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 49,665 · **Forks**: 1,906 · **Open issues**: 1,848 · **Contributors**: 466
+- **Stars**: 49,664 · **Forks**: 1,911 · **Open issues**: 1,848 · **Contributors**: 466
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 1280 · **Open PRs**: 62 · **Closed issues**: 1579 · **Open issues**: 269 · **Commits**: 3608
+- **Releases**: 38 · **Merged PRs**: 1280 · **Open PRs**: 63 · **Closed issues**: 1579 · **Open issues**: 269 · **Commits**: 3608
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 3 | 9 | 24 | 4 | 20 | 1 |
-| last60d | 2026-10-01 | 3 | 22 | 44 | 18 | 28 | 1 |
-| 90d | 2026-09-01 | 5 | 54 | 58 | 56 | 47 | 39 |
-| last180d | 2026-06-03 | 8 | 147 | 58 | 91 | 52 | 60 |
-| 360d | 2025-12-05 | 11 | 254 | 59 | 155 | 64 | 112 |
-| last720d | 2024-12-10 | 15 | 440 | 60 | 289 | 128 | 422 |
+| 30d | 2026-11-01 | 3 | 9 | 24 | 4 | 18 | 1 |
+| last60d | 2026-10-02 | 3 | 22 | 43 | 18 | 28 | 1 |
+| 90d | 2026-09-02 | 5 | 52 | 59 | 53 | 41 | 39 |
+| last180d | 2026-06-04 | 8 | 146 | 59 | 91 | 52 | 60 |
+| 360d | 2025-12-06 | 11 | 254 | 60 | 155 | 64 | 112 |
+| last720d | 2024-12-11 | 15 | 440 | 61 | 288 | 127 | 422 |
 
 ## Release assets
 
@@ -180,4 +170,4 @@ Install metadata for htmx lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:56:17Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:37:42Z._
