@@ -24,6 +24,16 @@ x install htmx
 | Svg | 1,013 | 4 | 23 | 44 |
 | Css | 873 | 19 | 152 | 2 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **5.1 / 10**
+
+评分最低的几项:
+
+- **Code-Review** (4/10) — Found 14/30 approved changesets -- score normalized to 4
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/bigskysoftware/htmx>
@@ -38,22 +48,22 @@ x install htmx
 
 ## 流行度
 
-- **Star**: 49,673 · **Fork**: 1,905 · **开放 issue**: 1,850 · **贡献者**: 466
+- **Star**: 49,672 · **Fork**: 1,845 · **开放 issue**: 1,853 · **贡献者**: 466
 
 ## 累计统计
 
-- **发布数**: 38 · **已合并 PR**: 1280 · **开放 PR**: 67 · **已关闭 issue**: 1579 · **开放 issue**: 271 · **提交数**: 3608
+- **发布数**: 38 · **已合并 PR**: 1280 · **开放 PR**: 68 · **已关闭 issue**: 1579 · **开放 issue**: 274 · **提交数**: 3608
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 8 | 22 | 1 | 13 | 0 |
-| last60d | 2026-10-07 | 3 | 21 | 45 | 16 | 30 | 0 |
-| 90d | 2026-09-07 | 3 | 41 | 60 | 39 | 40 | 0 |
-| last180d | 2026-06-09 | 8 | 139 | 63 | 87 | 54 | 0 |
-| 360d | 2025-12-11 | 11 | 248 | 64 | 155 | 66 | 0 |
-| last720d | 2024-12-16 | 14 | 434 | 65 | 288 | 129 | 402 |
+| 30d | 2026-11-08 | 1 | 8 | 20 | 0 | 15 | 1 |
+| last60d | 2026-10-09 | 3 | 19 | 43 | 14 | 33 | 1 |
+| 90d | 2026-09-09 | 3 | 38 | 60 | 34 | 43 | 12 |
+| last180d | 2026-06-11 | 8 | 138 | 64 | 87 | 57 | 56 |
+| 360d | 2025-12-13 | 11 | 248 | 65 | 154 | 68 | 111 |
+| last720d | 2024-12-18 | 14 | 434 | 66 | 285 | 131 | 400 |
 
 ## Release 资产
 
@@ -170,4 +180,4 @@ htmx 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T08:23:28Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T12:36:05Z._
