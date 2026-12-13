@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 210201,
       "digest": "sha256:29eb09abebb6e4e59e985abd463bc60a462a9d93bed784c555f3e2e8451cbc56",
-      "download_count": 81,
+      "download_count": 87,
       "created_at": "2026-11-18T01:44:02Z",
       "updated_at": "2026-11-18T01:44:03Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/htmax.js"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 79517,
       "digest": "sha256:178f42b3cca0296fa4918264940fa86c251b13a5e4bea33f65c96322adc61c29",
-      "download_count": 95,
+      "download_count": 96,
       "created_at": "2026-11-18T01:44:02Z",
       "updated_at": "2026-11-18T01:44:03Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/htmax.min.js"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 23479,
       "digest": "sha256:c4a987cf08aef918466251f3cd77facace080512d2cef2f1555dfb4d6f7a354f",
-      "download_count": 44,
+      "download_count": 45,
       "created_at": "2026-11-18T01:44:03Z",
       "updated_at": "2026-11-18T01:44:04Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/htmax.min.js.br"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 115977,
       "digest": "sha256:17767601e80ea6230e090ed7e4e37b8ab83392ecbf745e0ef3f7f3349487ab0c",
-      "download_count": 39,
+      "download_count": 41,
       "created_at": "2026-11-18T01:44:04Z",
       "updated_at": "2026-11-18T01:44:04Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/htmax.min.js.map"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 726,
       "digest": "sha256:c35526d5323179961d615f649dd7789f54909f98aac5ac34d559eac8b633e5a9",
-      "download_count": 37,
+      "download_count": 39,
       "created_at": "2026-11-18T01:44:09Z",
       "updated_at": "2026-11-18T01:44:10Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/htmx-2-compat.js.br"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 545,
       "digest": "sha256:2834a0bd97a6f7f60fe6ae511da959e064cec74b35381829b638763651754603",
-      "download_count": 33,
+      "download_count": 34,
       "created_at": "2026-11-18T01:44:10Z",
       "updated_at": "2026-11-18T01:44:10Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/htmx-2-compat.min.js.br"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 2436,
       "digest": "sha256:ed5fef95380bc31edf9e0fdb101b2bc1659fcdf66ae7fc54bb1fdb3680bcc1a4",
-      "download_count": 35,
+      "download_count": 36,
       "created_at": "2026-11-18T01:44:14Z",
       "updated_at": "2026-11-18T01:44:14Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/htmx-2-compat.min.js.map"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 30753,
       "digest": "sha256:e7329086bb7fb273e6e631fb0272285a56bb1a7d6432eef38b5a4a6d06a19916",
-      "download_count": 18,
+      "download_count": 19,
       "created_at": "2026-11-18T01:44:05Z",
       "updated_at": "2026-11-18T01:44:05Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/htmx.d.ts"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 12065,
       "digest": "sha256:16b812add93e8bf12dea355c8c2930b19752ee17f65f05b122960c193e139683",
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2026-11-18T01:44:04Z",
       "updated_at": "2026-11-18T01:44:04Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/htmx.esm.min.js.br"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 104422,
       "digest": "sha256:2d0a5a6e4189173788d841e4ddd69426f129bf6f8434ca9c854f7b9e33c785d3",
-      "download_count": 143,
+      "download_count": 146,
       "created_at": "2026-11-18T01:44:02Z",
       "updated_at": "2026-11-18T01:44:03Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/htmx.js"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 37477,
       "digest": "sha256:fd25ba3fe5e44768756f23862a6daa4f928192199a121e825e882e719bc8aabd",
-      "download_count": 451,
+      "download_count": 464,
       "created_at": "2026-11-18T01:44:03Z",
       "updated_at": "2026-11-18T01:44:04Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/htmx.min.js"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 12043,
       "digest": "sha256:eeb737515685a655bdd53c13086ee1438a207886b2120ed6ce7be478979e23fb",
-      "download_count": 18,
+      "download_count": 19,
       "created_at": "2026-11-18T01:44:04Z",
       "updated_at": "2026-11-18T01:44:04Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/htmx.min.js.br"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 57844,
       "digest": "sha256:540e947ef73d6b4a68d6d08091a630eeee9c34e15514f7897010dd5c2e98d8ca",
-      "download_count": 24,
+      "download_count": 25,
       "created_at": "2026-11-18T01:44:04Z",
       "updated_at": "2026-11-18T01:44:05Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/htmx.min.js.map"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 1053,
       "digest": "sha256:26015a2231f4b477085529adc3c80b19c4faf298db25be89bf7761a3ea8a7171",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-11-18T01:44:10Z",
       "updated_at": "2026-11-18T01:44:10Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/hx-alpine-compat.js.br"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 1742,
       "digest": "sha256:d2047ba85b277df33b44a890a470213246d0e8f7458ffa766e77c7347551767e",
-      "download_count": 39,
+      "download_count": 40,
       "created_at": "2026-11-18T01:44:05Z",
       "updated_at": "2026-11-18T01:44:05Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/hx-alpine-compat.min.js"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 777,
       "digest": "sha256:1aa96b079f1748cc94dcb401af038a0fc7abc42b6d928499677c72b5dd0ecd60",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-11-18T01:44:10Z",
       "updated_at": "2026-11-18T01:44:10Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/hx-browser-indicator.js.br"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 448,
       "digest": "sha256:86a257c504e7d58d9184be4e99d777cf5fe7d415687a2fe37f86a20bc75b0bd4",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-11-18T01:44:10Z",
       "updated_at": "2026-11-18T01:44:10Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/hx-browser-indicator.min.js.br"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 10715,
       "digest": "sha256:e953cfd47d9befaef0db1298319a88c680c7132ba7375cd8c915fe1ed6294d3d",
-      "download_count": 65,
+      "download_count": 67,
       "created_at": "2026-11-18T01:44:05Z",
       "updated_at": "2026-11-18T01:44:06Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/hx-csp.js"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 2893,
       "digest": "sha256:eaa7a341defe2f506257f6151a54fd783a0f5fe2d940d920c5988b69539c23cf",
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2026-11-18T01:44:10Z",
       "updated_at": "2026-11-18T01:44:10Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/hx-csp.js.br"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 4734,
       "digest": "sha256:84374c6041ca8a5c35d642b001ca8d74d639c41ab6599a2a3a038e53bf0ab2b6",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-11-18T01:44:14Z",
       "updated_at": "2026-11-18T01:44:14Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/hx-csp.min.js.map"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 1181,
       "digest": "sha256:bbaebf870be9f34f5a977efa850a14734abc515520dbeca7fa96c4d656ad81e5",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-11-18T01:44:10Z",
       "updated_at": "2026-11-18T01:44:10Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/hx-download.js.br"
@@ -1687,7 +1687,7 @@
       "state": "uploaded",
       "size": 3899,
       "digest": "sha256:ab904fb92c8765a29ff7487da4f4a079d331210b55190d9dbfefe4075b28480d",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-11-18T01:44:14Z",
       "updated_at": "2026-11-18T01:44:15Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/hx-head.min.js.map"
@@ -1759,7 +1759,7 @@
       "state": "uploaded",
       "size": 2140,
       "digest": "sha256:55583bddf9db1151c7e0f8f779a4a1d746f8492913481db55bdbd9643b1bfbbe",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-11-18T01:44:11Z",
       "updated_at": "2026-11-18T01:44:11Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/hx-history-cache.js.br"
@@ -1831,7 +1831,7 @@
       "state": "uploaded",
       "size": 1426,
       "digest": "sha256:a55571b2515961aae7782bc5387eac27ebc06957aae4ca8db0bc35e554ca59ee",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-11-18T01:44:11Z",
       "updated_at": "2026-11-18T01:44:11Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/hx-history-cache.min.js.br"
@@ -1867,7 +1867,7 @@
       "state": "uploaded",
       "size": 5968,
       "digest": "sha256:f77b92e783da263405058d45409fd94672a2a395be25c6b09cc1dd6a2d536e5c",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-11-18T01:44:14Z",
       "updated_at": "2026-11-18T01:44:15Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/hx-history-cache.min.js.map"
@@ -1975,7 +1975,7 @@
       "state": "uploaded",
       "size": 14932,
       "digest": "sha256:c29dec49d0abd152626c4136a66da38bd99b7d09da4dbc118c744743eed327d0",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-11-18T01:44:07Z",
       "updated_at": "2026-11-18T01:44:07Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/hx-live.min.js"
@@ -2011,7 +2011,7 @@
       "state": "uploaded",
       "size": 5097,
       "digest": "sha256:62e4f0e5de370f6ce5aef9f55ff4427010aed3a700869750d4a217cea892aeb1",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-11-18T01:44:11Z",
       "updated_at": "2026-11-18T01:44:12Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/hx-live.min.js.br"
@@ -2119,7 +2119,7 @@
       "state": "uploaded",
       "size": 9519,
       "digest": "sha256:b151c1c1594f5d16afdaee0428d428fc1b9a7666427791f24b0b98927012d249",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-11-18T01:44:11Z",
       "updated_at": "2026-11-18T01:44:12Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/hx-multipart.js.br"
@@ -2371,7 +2371,7 @@
       "state": "uploaded",
       "size": 611,
       "digest": "sha256:122f91c8fb22679b99757efbac8cc97d1ffa01b987cc688f2e4b5bdc7ed6d9eb",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-11-18T01:44:12Z",
       "updated_at": "2026-11-18T01:44:12Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/hx-pending.min.js.br"
@@ -2407,7 +2407,7 @@
       "state": "uploaded",
       "size": 2498,
       "digest": "sha256:648f571af3d1a0b76af64eb7590053a0d90b0dc61966a4af809e3c155c71a710",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-11-18T01:44:15Z",
       "updated_at": "2026-11-18T01:44:15Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/hx-pending.min.js.map"
@@ -2587,7 +2587,7 @@
       "state": "uploaded",
       "size": 3070,
       "digest": "sha256:0fd1f61f4d60717606728d2a331d4f9a8d20b579cd23b17c2ea19ab1c6a8b720",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-11-18T01:44:15Z",
       "updated_at": "2026-11-18T01:44:15Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/hx-preload.min.js.map"
@@ -2731,7 +2731,7 @@
       "state": "uploaded",
       "size": 211,
       "digest": "sha256:528770248bd94e5f5db022f28240adf170599d69609e61a467e1f27bbbdb376c",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-11-18T01:44:12Z",
       "updated_at": "2026-11-18T01:44:12Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/hx-prompt.min.js.br"
@@ -3307,7 +3307,7 @@
       "state": "uploaded",
       "size": 902,
       "digest": "sha256:462508eaaae43115d0b2ed96c1a967cc2c646e5b6bf7d51b6f978795116145ce",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-11-18T01:44:15Z",
       "updated_at": "2026-11-18T01:44:16Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/hx-targets.min.js.map"
@@ -3415,7 +3415,7 @@
       "state": "uploaded",
       "size": 922,
       "digest": "sha256:9e516c6608f765b568559a4caed3c3121eff2702fb7ce012f21775639d2699c3",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-11-18T01:44:09Z",
       "updated_at": "2026-11-18T01:44:09Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/hx-upsert.min.js"
@@ -3451,7 +3451,7 @@
       "state": "uploaded",
       "size": 458,
       "digest": "sha256:b0d9752a41726a1e1c536304d178824ab824d3e4e08849577cc5dee7242d84cc",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-11-18T01:44:13Z",
       "updated_at": "2026-11-18T01:44:13Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/hx-upsert.min.js.br"
@@ -3487,7 +3487,7 @@
       "state": "uploaded",
       "size": 1864,
       "digest": "sha256:f6ef073b132825bc1d0b4101bb4970ec81c1bae2687f86af7e281e12d937fbef",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-11-18T01:44:16Z",
       "updated_at": "2026-11-18T01:44:16Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/hx-upsert.min.js.map"
@@ -3559,7 +3559,7 @@
       "state": "uploaded",
       "size": 3897,
       "digest": "sha256:eb266d5e214ac90ca9cd9b927e0fe48b6d0eca56bb537d6880bbb952acc1882a",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-11-18T01:44:13Z",
       "updated_at": "2026-11-18T01:44:14Z",
       "browser_download_url": "https://github.com/bigskysoftware/htmx/releases/download/v4.0.2/hx-ws.js.br"
