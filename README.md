@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 49,720 · **Forks**: 1,780 · **Open issues**: 1,867 · **Contributors**: 466
+- **Stars**: 49,720 · **Forks**: 1,781 · **Open issues**: 1,868 · **Contributors**: 466
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 1280 · **Open PRs**: 91 · **Closed issues**: 1582 · **Open issues**: 285 · **Commits**: 3608
+- **Releases**: 38 · **Merged PRs**: 1280 · **Open PRs**: 92 · **Closed issues**: 1582 · **Open issues**: 286 · **Commits**: 3608
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 30 | 3 | 16 | 0 |
-| last60d | 2026-10-30 | 3 | 9 | 55 | 7 | 36 | 1 |
-| 90d | 2026-09-30 | 3 | 22 | 75 | 23 | 44 | 1 |
-| last180d | 2026-07-02 | 7 | 118 | 87 | 79 | 66 | 50 |
-| 360d | 2026-01-03 | 11 | 238 | 88 | 146 | 78 | 109 |
-| last720d | 2025-01-08 | 14 | 419 | 89 | 279 | 142 | 342 |
+| 30d | 2026-11-30 | 0 | 0 | 30 | 3 | 17 | 0 |
+| last60d | 2026-10-31 | 3 | 9 | 55 | 7 | 37 | 1 |
+| 90d | 2026-10-01 | 3 | 22 | 75 | 21 | 45 | 1 |
+| last180d | 2026-07-03 | 7 | 118 | 88 | 79 | 67 | 50 |
+| 360d | 2026-01-04 | 11 | 238 | 89 | 146 | 79 | 109 |
+| last720d | 2025-01-09 | 14 | 419 | 90 | 278 | 142 | 338 |
 
 ## Release assets
 
@@ -180,4 +180,4 @@ Install metadata for htmx lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:35:39Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:58:39Z._
